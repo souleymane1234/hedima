@@ -88,8 +88,10 @@ export default function ContactForm({
         <p>
           Pour une réponse immédiate, appelez le{' '}
           <a href={BRAND.phoneHref}>{BRAND.phone}</a>
-          {' '}ou écrivez-nous sur{' '}
-          <a href={BRAND.whatsappHref} target="_blank" rel="noopener noreferrer">WhatsApp</a>.
+          {', écrivez-nous sur '}
+          <a href={BRAND.whatsappHref} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          {' ou à '}
+          <a href={BRAND.emailHref}>{BRAND.email}</a>.
         </p>
       </div>
     )

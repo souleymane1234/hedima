@@ -19,7 +19,8 @@ export default function Privacy() {
         <article className="legal">
           <h2>Responsable du traitement</h2>
           <p>
-            HEDIMA, {BRAND.location}. Téléphone : {BRAND.phone}.
+            HEDIMA IMMOBILIER SERVICE, {BRAND.location}. Téléphone : {BRAND.phone}.
+            E-mail : {BRAND.email}.
           </p>
 
           <h2>Données concernées</h2>
@@ -52,7 +53,7 @@ export default function Privacy() {
           <h2>Vos droits</h2>
           <p>
             Vous pouvez demander l’accès, la rectification ou la suppression des informations qui
-            vous concernent en contactant Hedima au {BRAND.phone}.
+            vous concernent en contactant Hedima au {BRAND.phone} ou à {BRAND.email}.
           </p>
 
           <h2>Cookies</h2>

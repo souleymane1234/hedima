@@ -1,4 +1,4 @@
-import { ArrowUpRight, Building2, ConciergeBell, Palmtree, Paintbrush } from 'lucide-react'
+import { ArrowUpRight, Building2, ConciergeBell, HardHat } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import Img from './Img.jsx'
 import Reveal from './Reveal.jsx'
@@ -6,8 +6,7 @@ import Reveal from './Reveal.jsx'
 const ICONS = {
   'gestion-locative': Building2,
   conciergerie: ConciergeBell,
-  'location-saisonniere': Palmtree,
-  renovation: Paintbrush,
+  'approvisionnement-chantier': HardHat,
 }
 
 export default function ServiceCard({ service, delay = 0, index = 0 }) {

@@ -13,9 +13,18 @@ const COLORS = [
   { name: 'Anthracite', hex: '#1A1A1A', v: '--color-text', role: 'Texte', dark: true },
 ]
 
+const NUANCES = [
+  { name: 'Crème doux', hex: '#F8F4EE', v: '--color-cream-soft', role: 'Fond de page' },
+  { name: 'Ivoire', hex: '#FBF8F3', v: '--color-ivory', role: 'Surfaces claires' },
+  { name: 'Sable doux', hex: '#F3EBDD', v: '--color-sand-soft', role: 'Fond secondaire adouci' },
+  { name: 'Sable voile', hex: '#F7F2EA', v: '--color-sand-wash', role: 'Cartes et pastilles' },
+  { name: 'Bleu brume', hex: '#E8EEF2', v: '--color-hedima-wash', role: 'Fond bleu dilué' },
+  { name: 'Bleu moyen', hex: '#3D6A88', v: '--color-hedima-mid', role: 'Bleu adouci', dark: true },
+]
+
 const TYPE = [
-  { tag: 'H1', cls: 'h1', size: '48–64 px · Bold 700', sample: 'Votre patrimoine, gardé au cœur.' },
-  { tag: 'H2', cls: 'h2', size: '36–44 px · SemiBold 600', sample: 'Une gestion complète de votre patrimoine.' },
+  { tag: 'H1', cls: 'h1', size: '48–64 px · Bold 700', sample: 'L’excellence et la sérénité au service de votre quotidien.' },
+  { tag: 'H2', cls: 'h2', size: '36–44 px · SemiBold 600', sample: 'Nos trois expertises' },
   { tag: 'H3', cls: 'h3', size: '24–28 px · SemiBold 600', sample: 'Gestion locative' },
   { tag: 'H4', cls: 'h4', size: '18–20 px · Medium 500', sample: 'Prise de contact' },
 ]
@@ -31,6 +40,22 @@ export default function DesignSystem() {
         <SectionTitle id="ds-colors" title="Couleurs" />
         <div className="ds-grid ds-grid--swatches">
           {COLORS.map((c) => (
+            <div className="ds-swatch" key={c.v}>
+              <div className="ds-swatch__color" style={{ background: `var(${c.v})` }} />
+              <div className="ds-swatch__meta">
+                <strong>{c.name}</strong>
+                <code>{c.hex}</code><br />
+                <code>{c.v}</code><br />
+                {c.role}
+              </div>
+            </div>
+          ))}
+        </div>
+        <div style={{ marginTop: 'var(--space-8)' }}>
+          <SectionTitle id="ds-nuances" title="Nuances" text="Déclinaisons adoucies de la charte, utilisées pour les fonds, les cartes et les voiles." />
+        </div>
+        <div className="ds-grid ds-grid--swatches">
+          {NUANCES.map((c) => (
             <div className="ds-swatch" key={c.v}>
               <div className="ds-swatch__color" style={{ background: `var(${c.v})` }} />
               <div className="ds-swatch__meta">
@@ -73,7 +98,7 @@ export default function DesignSystem() {
 
       <Section tone="white" aria-labelledby="ds-buttons">
         <SectionTitle id="ds-buttons" title="Boutons" />
-        <div className="ds-panel ds-panel--light" style={{ background: 'var(--color-cream)' }}>
+        <div className="ds-panel ds-panel--light" style={{ background: 'var(--color-cream-soft)' }}>
           <div className="ds-row">
             <Button>Principal</Button>
             <Button variant="gold">Accent or</Button>
@@ -98,7 +123,7 @@ export default function DesignSystem() {
       <Section tone="cream" aria-labelledby="ds-logo">
         <SectionTitle id="ds-logo" title="Logo" />
         <div className="ds-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))' }}>
-          <div className="ds-panel" style={{ background: 'var(--color-white)', boxShadow: 'var(--shadow-soft)' }}>
+          <div className="ds-panel" style={{ background: 'var(--color-ivory)', boxShadow: 'var(--shadow-soft)' }}>
             <Logo height={64} />
           </div>
           <div className="ds-panel" style={{ background: 'var(--color-hedima)' }}>

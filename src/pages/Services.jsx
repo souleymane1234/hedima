@@ -12,15 +12,15 @@ export default function Services() {
   return (
     <>
       <Seo
-        title="Nos services | Gestion locative, conciergerie et rénovation — HEDIMA"
-        description="Hedima propose une gestion complète du patrimoine immobilier à Abidjan : gestion locative, conciergerie, location saisonnière et rénovation."
+        title="Nos services | Gestion locative, conciergerie privée et chantier — HEDIMA"
+        description="Les trois expertises de HEDIMA IMMOBILIER SERVICE : gestion locative longue et courte durée, conciergerie privée et approvisionnement chantier."
       />
       <PageHero
-        eyebrow="Nos services"
-        title="Une gestion complète de votre patrimoine."
-        text="Quatre accompagnements, une même exigence de clarté et de rigueur. Chaque service peut être engagé séparément ou dans le cadre d’une prise en charge plus large."
+        eyebrow="Nos trois expertises"
+        title="Une prise en charge complète de votre bien."
+        text="Gestion locative, conciergerie privée et approvisionnement chantier. Chaque expertise peut être engagée séparément ou dans le cadre d’un accompagnement plus large."
         image="/images/villa.webp"
-        alt="Résidence contemporaine valorisée par une gestion immobilière professionnelle"
+        alt="Villa contemporaine avec piscine à Bonoua, Côte d’Ivoire"
       />
 
       {SERVICES.map((service, index) => {
@@ -45,7 +45,7 @@ export default function Services() {
                 delay={120}
                 className="split__copy service-detail__copy"
               >
-                <p className="eyebrow">0{index + 1}</p>
+                <p className="eyebrow">0{index + 1} · {service.subtitle}</p>
                 <h2 id={`${service.id}-title`}>{service.title}</h2>
                 <p className="lead">{service.short}</p>
                 <p>{service.text}</p>
@@ -79,8 +79,9 @@ export default function Services() {
       })}
 
       <CTASection
-        title="Un bien, plusieurs besoins."
-        text="Parlons de la formule d’accompagnement la plus juste pour votre patrimoine."
+        title="Simplifiez votre quotidien dès aujourd’hui"
+        text="Que vous ayez un bien à louer, un chantier à équiper ou besoin d’un dépannage rapide à domicile, notre équipe est à votre écoute."
+        label="Contactez-nous"
       />
     </>
   )

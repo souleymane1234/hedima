@@ -42,11 +42,11 @@ export default function Hero() {
 
       <div className="hero__content">
         <div className="hero__copy">
-          <p className="eyebrow">Gestion de patrimoine immobilier · Abidjan</p>
+          <p className="eyebrow">Gestion locative · Conciergerie privée · Approvisionnement chantier</p>
           <h1 id="hero-title">{BRAND.slogan}</h1>
           <p className="lead">
-            Confiez-nous la gestion de votre bien immobilier et profitez d’une prise en charge
-            intégrale, transparente et rigoureuse.
+            {BRAND.tagline}. HEDIMA IMMOBILIER SERVICE gère, entretient et valorise vos biens,
+            de la construction ou rénovation jusqu’à la mise en location.
           </p>
           <div className="hero__actions">
             <Button to="/services" variant="gold" icon={<ArrowRight size={18} aria-hidden="true" />}>

@@ -1,4 +1,4 @@
-import { ArrowRight, Shield, Eye, Sparkles } from 'lucide-react'
+import { ArrowRight, UserRound, ShieldCheck, Eye } from 'lucide-react'
 import Hero from '../components/home/Hero.jsx'
 import Section from '../components/common/Section.jsx'
 import SectionTitle from '../components/common/SectionTitle.jsx'
@@ -9,22 +9,23 @@ import ServiceCard from '../components/common/ServiceCard.jsx'
 import ValueCard from '../components/common/ValueCard.jsx'
 import CTASection from '../components/common/CTASection.jsx'
 import Seo from '../components/common/Seo.jsx'
+import { BRAND } from '../data/brand.js'
 import { SERVICES, VALUES, APPROACH_STEPS } from '../data/services.js'
 
 const ICONS = {
-  serenite: <Shield size={26} strokeWidth={1.6} />,
+  interlocuteur: <UserRound size={26} strokeWidth={1.6} />,
+  reactivite: <ShieldCheck size={26} strokeWidth={1.6} />,
   transparence: <Eye size={26} strokeWidth={1.6} />,
-  reactivite: <Sparkles size={26} strokeWidth={1.6} />,
 }
 
-const PILLARS = ['Sérénité', 'Transparence', 'Réactivité']
+const PILLARS = ['Gestion locative', 'Conciergerie privée', 'Approvisionnement chantier']
 
 export default function Home() {
   return (
     <>
       <Seo
-        title="HEDIMA — Votre patrimoine, gardé au cœur. | Gestion immobilière à Abidjan"
-        description="Hedima accompagne les propriétaires de biens immobiliers à Cocody, Abidjan : gestion locative, conciergerie, location saisonnière et rénovation en Côte d’Ivoire."
+        title={`${BRAND.shortName} — ${BRAND.slogan}`}
+        description="HEDIMA IMMOBILIER SERVICE est votre partenaire de confiance pour gérer, entretenir et valoriser vos biens immobiliers en Côte d’Ivoire. Gestion locative, conciergerie privée et approvisionnement chantier."
       />
       <Hero />
 
@@ -39,9 +40,15 @@ export default function Home() {
           <Reveal variant="right" delay={140} className="split__copy">
             <SectionTitle
               id="intro-title"
-              title="Votre patrimoine mérite une attention particulière."
-              text="Hedima accompagne les propriétaires de biens immobiliers en Côte d’Ivoire. Depuis Cocody, à Abidjan, nous valorisons vos investissements et vous libérons des contraintes du quotidien."
+              title="Qui sommes-nous ?"
+              text="HEDIMA IMMOBILIER SERVICE est votre partenaire de confiance pour gérer, entretenir et valoriser vos biens immobiliers en Côte d’Ivoire."
             />
+            <p>
+              Nous accompagnons les propriétaires, bailleurs et particuliers à chaque étape :
+              de la construction ou rénovation de votre bien jusqu’à sa mise en location,
+              tout en assurant une conciergerie privée sur mesure pour régler tous les imprévus
+              et besoins techniques du quotidien.
+            </p>
             <ul className="pill-list">
               {PILLARS.map((label, i) => (
                 <Reveal as="li" key={label} delay={220 + i * 90} variant="scale">
@@ -62,8 +69,8 @@ export default function Home() {
         <Reveal variant="up">
           <SectionTitle
             id="services-title"
-            title="Une gestion complète de votre patrimoine."
-            text="Quatre métiers, une même exigence : prendre soin de votre bien comme s’il s’agissait du nôtre."
+            title="Nos trois expertises"
+            text="Gestion locative, conciergerie privée et approvisionnement chantier : un partenaire unique pour simplifier votre quotidien."
           />
         </Reveal>
         <div className="card-grid card-grid--services">
@@ -78,13 +85,13 @@ export default function Home() {
         </div>
       </Section>
 
-      <Section tone="white" aria-labelledby="why-title" className="values-section">
+      <Section tone="mist" aria-labelledby="why-title" className="values-section">
         <Reveal variant="up">
           <SectionTitle
             id="why-title"
             align="center"
-            title="Votre bien entre de bonnes mains."
-            text="Hedima s’adresse aux propriétaires qui souhaitent une prise en charge intégrale, sans perdre la lisibilité de ce qui se passe sur leur bien."
+            title="Notre promesse"
+            text="Un accompagnement pensé pour vous libérer des contraintes du quotidien, avec clarté et fiabilité."
           />
         </Reveal>
         <div className="card-grid card-grid--3 card-grid--values">
@@ -105,8 +112,8 @@ export default function Home() {
         <Reveal variant="up">
           <SectionTitle
             id="approche-title"
-            title="Notre approche"
-            text="Un parcours simple, pensé pour clarifier la relation dès le premier échange. Il s’agit d’une proposition d’accompagnement, non d’un processus contractuel."
+            title="Simplifiez votre quotidien"
+            text="Que vous ayez un bien à louer, un chantier à équiper ou besoin d’un dépannage rapide à domicile, notre équipe est à votre écoute."
           />
         </Reveal>
         <ol className="timeline">
@@ -128,7 +135,11 @@ export default function Home() {
         </ol>
       </Section>
 
-      <CTASection />
+      <CTASection
+        title="Simplifiez votre quotidien dès aujourd’hui"
+        text="Que vous ayez un bien à louer, un chantier à équiper ou besoin d’un dépannage rapide à domicile, notre équipe est à votre écoute."
+        label="Contactez-nous"
+      />
     </>
   )
 }

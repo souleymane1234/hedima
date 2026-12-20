@@ -19,7 +19,7 @@ export default function Logo({ variant = 'default', height = 52, className = '' 
         <img
           className="logo__img"
           src={src}
-          alt="HEDIMA"
+          alt="HEDIMA IMMOBILIER SERVICE"
           width={Math.round(height * 3.17)}
           height={height}
           onError={() => setMissing(true)}

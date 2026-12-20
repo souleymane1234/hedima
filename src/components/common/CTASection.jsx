@@ -4,11 +4,11 @@ import Button from './Button.jsx'
 import Reveal from './Reveal.jsx'
 
 export default function CTASection({
-  title = 'Et si vous confiiez votre patrimoine à des experts ?',
-  text = 'Parlons ensemble de votre projet immobilier.',
-  label = 'Contactez notre équipe',
+  title = 'Simplifiez votre quotidien dès aujourd’hui',
+  text = 'Que vous ayez un bien à louer, un chantier à équiper ou besoin d’un dépannage rapide à domicile, notre équipe est à votre écoute.',
+  label = 'Contactez-nous',
   to = '/contact',
-  tone = 'hedima',
+  tone = 'mist',
 }) {
   return (
     <Section tone={tone} className="cta-section" aria-labelledby="cta-title">

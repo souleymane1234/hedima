@@ -23,10 +23,10 @@
 
 /* Variantes */
 .btn--gold { --btn-bg: var(--color-gold); --btn-fg: var(--color-text); --btn-border: var(--color-gold); --btn-bg-hover: var(--color-gold-dark); --btn-fg-hover: var(--color-white); }
-.btn--outline { --btn-bg: transparent; --btn-fg: var(--color-hedima); --btn-border: var(--color-hedima); --btn-bg-hover: var(--color-hedima); --btn-fg-hover: var(--color-white); }
-.btn--outline-light { --btn-bg: transparent; --btn-fg: var(--color-white); --btn-border: rgba(255,255,255,0.7); --btn-bg-hover: var(--color-white); --btn-fg-hover: var(--color-hedima); }
+.btn--outline { --btn-bg: transparent; --btn-fg: var(--color-hedima); --btn-border: rgba(12, 70, 110, 0.42); --btn-bg-hover: var(--color-hedima); --btn-fg-hover: var(--color-white); }
+.btn--outline-light { --btn-bg: transparent; --btn-fg: var(--color-white); --btn-border: rgba(255,255,255,0.62); --btn-bg-hover: var(--color-ivory); --btn-fg-hover: var(--color-hedima); }
 .btn--pay { --btn-bg: var(--color-pay); --btn-fg: var(--color-white); --btn-border: var(--color-pay); --btn-bg-hover: #4F748C; }
-.btn--ghost { --btn-bg: transparent; --btn-fg: var(--color-hedima); --btn-border: transparent; --btn-bg-hover: rgba(12,70,110,0.08); --btn-fg-hover: var(--color-hedima); padding-inline: 1rem; }
+.btn--ghost { --btn-bg: transparent; --btn-fg: var(--color-hedima); --btn-border: transparent; --btn-bg-hover: rgba(12,70,110,0.07); --btn-fg-hover: var(--color-hedima); padding-inline: 1rem; }
 
 /* Tailles */
 .btn--sm { min-height: 40px; padding: 0.55rem 1.25rem; font-size: 0.875rem; }

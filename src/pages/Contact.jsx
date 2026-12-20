@@ -1,4 +1,4 @@
-import { Phone, MapPin, MessageCircle } from 'lucide-react'
+import { Phone, MapPin, MessageCircle, Mail } from 'lucide-react'
 import PageHero from '../components/common/PageHero.jsx'
 import Section from '../components/common/Section.jsx'
 import Button from '../components/common/Button.jsx'
@@ -11,34 +11,41 @@ export default function Contact() {
   return (
     <>
       <Seo
-        title="Contact HEDIMA | Cocody, Abidjan — Gestion immobilière"
-        description="Contactez Hedima à Cocody, Abidjan. Téléphone +225 07 68 11 80 09. Formulaire de demande pour la gestion de votre bien immobilier."
+        title="Contact HEDIMA | Cocody, Abidjan"
+        description="Contactez HEDIMA IMMOBILIER SERVICE à Cocody, Abidjan. Téléphone et WhatsApp +225 0768118009. E-mail : servicecommercial@hedima.net."
       />
       <PageHero
         eyebrow="Contact"
-        title="Parlons de votre patrimoine."
-        text="Une question, un bien à confier, un premier échange : l’équipe Hedima vous répond depuis Cocody, Abidjan."
+        title="Simplifiez votre quotidien dès aujourd’hui"
+        text="Que vous ayez un bien à louer, un chantier à équiper ou besoin d’un dépannage rapide à domicile, notre équipe est à votre écoute."
         image="/images/tropical.webp"
-        alt="Villa tropicale contemporaine, visuel d’accueil de la page contact Hedima"
+        alt="Villa blanche tropicale avec palmiers et piscine, Afrique de l’Ouest"
       />
 
       <Section tone="white" aria-labelledby="contact-title">
         <div className="contact-layout">
           <Reveal>
-            <h2 id="contact-title">Nous trouver</h2>
+            <h2 id="contact-title">Contactez-nous</h2>
             <ul className="contact-facts">
+              <li>
+                <MapPin size={20} aria-hidden="true" />
+                <div>
+                  <span>Adresse</span>
+                  <strong>{BRAND.location}</strong>
+                </div>
+              </li>
               <li>
                 <Phone size={20} aria-hidden="true" />
                 <div>
-                  <span>Téléphone</span>
+                  <span>Téléphone / WhatsApp</span>
                   <a href={BRAND.phoneHref}>{BRAND.phone}</a>
                 </div>
               </li>
               <li>
-                <MapPin size={20} aria-hidden="true" />
+                <Mail size={20} aria-hidden="true" />
                 <div>
-                  <span>Localisation</span>
-                  <strong>{BRAND.location}</strong>
+                  <span>E-mail</span>
+                  <a href={BRAND.emailHref}>{BRAND.email}</a>
                 </div>
               </li>
             </ul>
@@ -52,9 +59,6 @@ export default function Contact() {
                 WhatsApp
               </Button>
             </div>
-            <p className="small">
-              Aucune adresse e-mail officielle n’est publiée sur ce site.
-            </p>
           </Reveal>
           <Reveal delay={80}>
             <ContactForm />

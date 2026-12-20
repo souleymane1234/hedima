@@ -1,6 +1,6 @@
 # HEDIMA — Site officiel
 
-Site vitrine de Hedima, accompagnement et gestion de patrimoine immobilier à Cocody, Abidjan.
+Site vitrine de HEDIMA IMMOBILIER SERVICE, partenaire immobilier global à Cocody, Abidjan : gestion locative, conciergerie privée et approvisionnement chantier.
 
 ## Démarrage
 ```bash

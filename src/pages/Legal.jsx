@@ -19,17 +19,15 @@ export default function Legal() {
         <article className="legal">
           <h2>Éditeur</h2>
           <p>
-            Le présent site est édité par <strong>HEDIMA</strong>, entreprise spécialisée dans
-            l’accompagnement et la gestion de patrimoine immobilier.
+            Le présent site est édité par <strong>HEDIMA IMMOBILIER SERVICE</strong>, partenaire
+            de gestion, d’entretien et de valorisation de biens immobiliers en Côte d’Ivoire.
           </p>
           <p>
-            Localisation : {BRAND.location}.
+            Adresse : {BRAND.location}.
             <br />
-            Téléphone : {BRAND.phone}.
-          </p>
-          <p>
-            Aucune adresse e-mail ni aucun nom de domaine officiel supplémentaire ne sont publiés
-            sur ce site.
+            Téléphone / WhatsApp : {BRAND.phone}.
+            <br />
+            E-mail : <a href={BRAND.emailHref}>{BRAND.email}</a>.
           </p>
 
           <h2>Objet du site</h2>
@@ -56,7 +54,8 @@ export default function Legal() {
 
           <h2>Contact</h2>
           <p>
-            Pour toute question, contactez Hedima par téléphone au {BRAND.phone} ou via WhatsApp.
+            Pour toute question, contactez Hedima par téléphone au {BRAND.phone}, via WhatsApp
+            ou par e-mail à {BRAND.email}.
           </p>
         </article>
       </Section>

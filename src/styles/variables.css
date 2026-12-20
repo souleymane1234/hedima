@@ -11,9 +11,30 @@
   --color-hedima-dark: #093552;
   --color-gold-dark: #B8862A;
   --color-white: #FFFFFF;
-  --color-text-soft: #4A4A4A;
-  --color-line: rgba(26, 26, 26, 0.12);
+  --color-text-soft: #4A5560;
+  --color-line: rgba(12, 70, 110, 0.12);
   --color-line-light: rgba(255, 255, 255, 0.22);
+
+  /* Nuances — intensité réduite, mélanges sable / crème / bleu */
+  --color-ivory: #FBF8F3;
+  --color-cream-soft: #F8F4EE;
+  --color-sand-soft: #F3EBDD;
+  --color-sand-wash: #F7F2EA;
+  --color-hedima-mid: #3D6A88;
+  --color-hedima-soft: #7A9BB0;
+  --color-hedima-wash: #E8EEF2;
+  --color-hedima-mist: #F2F6F8;
+  --color-gold-soft: #E4C27A;
+  --color-gold-wash: #F6EBD3;
+
+  /* Surfaces d’interface */
+  --surface-page: var(--color-cream-soft);
+  --surface-raised: var(--color-ivory);
+  --surface-cream: var(--color-cream-soft);
+  --surface-sand: var(--color-sand-soft);
+  --surface-mist: var(--color-hedima-wash);
+  --surface-card: var(--color-ivory);
+  --surface-header: rgba(248, 244, 238, 0.94);
 
   /* Typographie */
   --font-main: 'Montserrat', sans-serif;
@@ -50,8 +71,8 @@
   --radius-sm: 6px;
   --radius-md: 14px;
   --radius-pill: 999px;
-  --shadow-soft: 0 10px 30px -12px rgba(12, 70, 110, 0.25);
-  --shadow-lift: 0 22px 44px -18px rgba(12, 70, 110, 0.38);
+  --shadow-soft: 0 10px 30px -14px rgba(12, 70, 110, 0.16);
+  --shadow-lift: 0 22px 44px -18px rgba(12, 70, 110, 0.24);
 
   /* Mouvement */
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);

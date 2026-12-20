@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Phone, MapPin, MessageCircle } from 'lucide-react'
+import { Phone, MapPin, MessageCircle, Mail } from 'lucide-react'
 import Logo from '../common/Logo.jsx'
 import Container from '../common/Container.jsx'
 import Button from '../common/Button.jsx'
@@ -14,9 +14,8 @@ export default function Footer() {
             <Logo variant="light" height={52} />
             <p className="site-footer__slogan">{BRAND.slogan}</p>
             <p>
-              Hedima accompagne les propriétaires de biens immobiliers en Côte d’Ivoire.
-              Depuis Cocody, à Abidjan, nous valorisons vos investissements et vous libérons
-              des contraintes du quotidien.
+              HEDIMA IMMOBILIER SERVICE est votre partenaire de confiance pour gérer,
+              entretenir et valoriser vos biens immobiliers en Côte d’Ivoire.
             </p>
           </div>
 
@@ -47,6 +46,10 @@ export default function Footer() {
             <a href={BRAND.phoneHref}>
               <Phone size={18} aria-hidden="true" />
               {BRAND.phone}
+            </a>
+            <a href={BRAND.emailHref}>
+              <Mail size={18} aria-hidden="true" />
+              {BRAND.email}
             </a>
             <span>
               <MapPin size={18} aria-hidden="true" />
